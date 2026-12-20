@@ -10,7 +10,7 @@ namespace GitDemoAPI.Controllers
         [HttpGet]
         public IActionResult GetEmps()
         {
-           var emps= new [] 
+           var emps= new []   
            { 
               new Models.Employee{ Eno = 1, Ename = "Pramod" },
               new Models.Employee{ Eno = 2, Ename = "Ravi" },
