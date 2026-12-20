@@ -1,0 +1,6 @@
+@GitDemoAPI_HostAddress = http://localhost:5139
+
+GET {{GitDemoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
