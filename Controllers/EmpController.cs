@@ -12,7 +12,7 @@ namespace GitDemoAPI.Controllers
         {
            var emps= new []   
            { 
-              new Models.Employee{ Eno = 1, Ename = "Pramod" },
+              new Models.Employee{ Eno = 1, Ename = "Pramod Kumar" },
               new Models.Employee{ Eno = 2, Ename = "Ravi" },
               new Models.Employee{ Eno = 3, Ename = "Raju" },
               new Models.Employee{ Eno = 4, Ename = "Kiran" }
